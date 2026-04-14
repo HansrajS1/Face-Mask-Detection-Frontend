@@ -13,6 +13,7 @@
     "@tensorflow/tfjs": "^4.22.0",
     "@tensorflow/tfjs-backend-wasm": "^4.22.0",
     "next": "16.2.3",
+    "onnxruntime-web": "^1.24.3",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "react-webcam": "^7.2.0"

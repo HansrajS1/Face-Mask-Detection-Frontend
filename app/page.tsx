@@ -1,6 +1,5 @@
-// app/page.js
-import ProMaskDetector from "../components/ProMaskDetector";
+import ClientDetector from "../components/ClientDetector";
 
-export default function Home() {
-  return <ProMaskDetector />;
+export default function Page() {
+  return <ClientDetector />;
 }
