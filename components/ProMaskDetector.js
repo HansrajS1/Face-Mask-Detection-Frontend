@@ -342,7 +342,7 @@ export default function ProMaskDetector() {
         {/* HEADER */}
         <div style={{ textAlign: "center", marginBottom: "32px" }}>
           <div style={S.badge}>AI Vision · Real-time</div>
-          <h1 style={S.h1}>Mask Detector</h1>
+          <h1 style={S.h1}>Face Mask Detection Using CNN and Real-Time</h1>
           <p style={S.sub}>On-device detection — no data leaves your browser</p>
         </div>
 
