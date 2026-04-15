@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Face Mask Detector",
-    template: "%s | Face Mask Detector",
+    default: "Face Mask Detection",
+    template: "%s | Face Mask Detection",
   },
   description:
     "Detect face masks in real-time using your webcam and CCTV footage.",
