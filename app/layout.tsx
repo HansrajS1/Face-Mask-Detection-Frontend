@@ -17,8 +17,14 @@ export const metadata: Metadata = {
     default: "Face Mask Detection",
     template: "%s | Face Mask Detection",
   },
+
   description:
     "Detect face masks in real-time using your webcam and CCTV footage.",
+
+  verification: {
+    google: "ZUX-630HOY-xmkRc6Hvb84RfQGlFVKi2ZB_XUqVFjGE",
+  },
+
   icons: {
     icon: [
       { url: "/favicon.png", type: "image/x-icon" },
